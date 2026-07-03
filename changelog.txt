@@ -1,0 +1,89 @@
+# Solid Mega Sukses — Changelog
+
+## Iteration 1: Multi-Page Structure Created
+- Created `about.html` with dedicated about page (Our Story, Mission/Vision, Core Values, Stats)
+- Created `divisions.html` with dedicated divisions page (FF&E, OS&E, Wine & Spirits detailed sections + CTA)
+- Created `contact.html` with dedicated contact page (Form with division selector, contact info, business hours, map link)
+- Navbar/footer links updated across all pages for cross-navigation
+
+## Iteration 2: Shared External Resources Extracted
+- Created `styles.css` — extracted all shared styles from inline `<style>` blocks into one file
+- Created `script.js` — extracted all shared JS (lucide init, mobile menu, scroll reveal, counter animation) into one file
+- All HTML pages now reference external `styles.css` and `script.js` instead of duplicating inline
+
+## Iteration 3: index.html Updated to External References
+- Replaced inline `<style>` block with `<link rel="stylesheet" href="styles.css">`
+- Replaced inline `<script>` blocks with `<script src="script.js"></script>`
+- Updated nav links across all pages: about.html, divisions.html, contact.html (was internal anchors)
+- Added `meta description` tags for SEO
+- Improved division card images with more specific alt text
+
+## Iteration 4: Typography Upgrade (styles.css)
+- Premium Google Font pairing applied globally: Playfair Display (headings h1-h6) + Inter (body text)
+- Full typography hierarchy defined in CSS: `clamp()` fluid sizing for all heading levels
+- Line-height and letter-spacing fine-tuned per level for luxury brand feel
+- Body text optimized with generous line-height (1.75) for readability
+
+## Iteration 5: Image Enhancement & Object-Fit Rules (styles.css)
+- Division images use specific Unsplash URLs matched to keywords:
+  - FF&E: luxury hotel furniture/bespoke craftsmanship
+  - OS&E: fine dining table setting/glassware/cutlery
+  - Wine & Spirits: curated wine cellar/premium bottles
+- All images enforce `object-fit: cover` via CSS (not just inline classes)
+- Hero background uses high-res Unsplash luxury hotel image
+
+## Iteration 6: UI/UX Polish — Card Shadows & Hover Effects (styles.css)
+- Division cards: elevated translateY(-8px) + gold border + deep box-shadow on hover
+- All feature icon circles: scale(1.08) + gold glow background on hover
+- All stat cards: lift + shadow transition on hover
+- Partner logo placeholders: subtle scale up + warm bg tint on hover
+- Card wrapper: gradient overlay fades in on card hover
+
+## Iteration 7: UI/UX Polish — Button & Link Transitions (styles.css)
+- Gold gradient buttons: gold pulse animation on hover (box-shadow breathing effect)
+- All interactive elements (links, buttons, inputs, selects): smooth transition-all .25s ease
+- Arrow icons in links: translateX on parent group hover
+- Footer links: underline-offset text-decoration on hover
+- Input fields: custom focus ring with gold tint + glow shadow
+
+## Iteration 8: Layout Spacing & Breathing Room (styles.css)
+- Fluid section padding via clamp() — generous whitespace typical of high-end corporate sites
+- Section scroll-margin-top: 80px for fixed navbar offset
+- All dividers, badges, and sections use consistent gold-line spacing
+- Better responsive text sizing with clamp() across all pages
+
+## Iteration 9: Sync Rule Compliance Check
+- NAVBAR verified identical structure on all 4 pages (nav.html): logo + desktop links + mobile menu
+- FOOTER verified identical structure on all 4 pages: brand col + quick links + divisions + contact info
+- Gold gradient definitions consistent across all files (Tailwind config)
+- Navbar active-link indicator pattern applied uniformly
+- Mobile menu styling synced with current page indicator
+
+## Iteration 10: JavaScript Enhancements (script.js v2)
+- Added active nav-link section detection on scroll
+- Parallax handling improved to work with multiple `.hero-bg` elements across pages
+- Safe null checks added for all DOM element access
+- Mobile menu cross-page link closing behavior preserved
+
+## Summary of Changes
+- ✅ Typography: Playfair Display + Inter pairing, fluid clamp() sizing, luxury hierarchy
+- ✅ Images: Premium Unsplash URLs per division, object-fit cover enforced
+- ✅ UI/UX: Card shadows/hover lifts, button pulse animations, smooth transitions everywhere
+- ✅ Structure: Multi-page architecture (index.html, about.html, divisions.html, contact.html)
+- ✅ Maintenance: External styles.css + script.js eliminates inline duplication across 4 pages
+- ✅ SYNC RULE: Navbar + Footer synced identically on all pages
+
+## Iteration 11: Partners Page Created + Nav Sync + Unique Hero Images
+- **NEW PAGE**: Created `partners.html` with full hero section, 3-tier partner showcase grid (FF&E / OS&E / Premium Beverages — 12 featured partners with images and country tags), Global Reach stats block, and CTA section
+- **NAV SYNC**: All Partners links across all 5 pages fixed — replaced stale `index.html#partners` references with direct `partners.html` navigation in:
+  - Desktop navbar (all 5 pages)
+  - Mobile hamburger menu (all 5 pages)
+  - Footer Quick Links section (about.html, divisions.html, contact.html)
+- **UNIQUE HERO IMAGES** — each page now has a distinct background image:
+  - `index.html`: luxury hotel lobby (`photo-1582719478250`)
+  - `about.html`: corporate/handshake (`photo-1560179707-f14e90ef36ca`)
+  - `divisions.html`: fine dining/restaurant (`photo-1414235077428-338989a2e830`)
+  - `contact.html`: hotel reception/concierge (`photo-1559827266-dc11f3cf43af`)
+  - `partners.html`: premium warehouse/logistics (`photo-1586528116311-ad8dd3c831b3`)
+- All hero sections use inline `style="background-image: url(...)"` with overlay gradient div preserved
+- No broken links verified — all nav routes resolve correctly

@@ -1,0 +1,208 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us &mdash; Solid Mega Sukses</title>
+  <meta name="description" content="Contact Solid Mega Sukses for premium FF&E, OS&E, and Wine & Spirits B2B hospitality supply solutions. Headquartered in Bintan, Riau Islands." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:     { 900:'#0a1628', 800:'#0f2140', 700:'#132d5e', 600:'#1a3a7a', 500:'#2552a8' },
+            gold:     { 500:'#c9a84c', 400:'#dfc06a', 300:'#e8d296' },
+            charcoal: { 900:'#1a1a2e', 800:'#22223b', 700:'#2d2d4a' }
+          },
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            body:    ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:title" content="Contact Us &mdash; Solid Mega Sukses" />
+  <meta property="og:description" content="Contact Solid Mega Sukses for premium FF&E, OS&E, and Wine & Spirits B2B hospitality supply solutions. Headquartered in Bintan, Riau Islands." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://solidmegasukses.com/contact.html" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-white text-charcoal-900 antialiased">
+
+<!-- ======================== NAVBAR ======================== -->
+<nav id="navbar" class="fixed top-0 inset-x-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/20 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-[72px]">
+    <a href="index.html" class="flex items-center gap-2"><span class="w-9 h-9 rounded-lg gold-grad flex items-center justify-center"><i data-lucide="building-2" class="w-5 h-5 text-navy-900"></i></span><span class="text-white font-heading font-semibold text-lg tracking-wide hidden sm:block">Solid Mega Sukses</span></a>
+    <div class="hidden lg:flex items-center gap-8"><a href="index.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.home">Home</a><a href="about.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.about">About Us</a><a href="divisions.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.products">Our Products</a><a href="partners.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.partners">Partners</a><a href="contact.html" class="text-white text-sm font-semibold border-b-2 border-gold-500 pb-0.5" aria-current="page" data-i18n="nav.contact">Contact</a><a href="contact.html" class="gold-grad text-navy-900 font-semibold text-sm px-5 py-2.5 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow ml-2" data-i18n="nav.quote">Request a Quote</a><button class="lang-btn flex items-center gap-2 px-3 py-1.5 text-sm font-semibold rounded-full border border-gold-500/50 hover:bg-gold-500/10 transition-all focus:outline-none group">
+        <i data-lucide="globe" class="w-4 h-4 text-gold-400 group-hover:animate-pulse"></i>
+        <span class="text-gray-300">Lang:</span>
+        <span class="lang-text text-gold-400">ID</span>
+      </button></div>
+    <button id="menuBtn" class="lg:hidden text-white p-1"><i data-lucide="menu" class="w-6 h-6"></i></button>
+  </div>
+  <div id="mobMenu" class="lg:hidden bg-navy-800 border-t border-gold-500/10"><div class="flex flex-col gap-1 px-4 py-3"><a href="index.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.home">Home</a><a href="about.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.about">About Us</a><a href="divisions.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.products">Our Products</a><a href="partners.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.partners">Partners</a><a href="contact.html" class="text-white py-2 text-sm font-semibold border-b border-gold-500/30" data-i18n="nav.contact">Contact</a><a href="contact.html" class="gold-grad text-navy-900 font-semibold text-sm px-5 py-2.5 rounded-lg text-center mt-1" data-i18n="nav.quote">Request a Quote</a><button class="lang-btn flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-full border border-gold-500/50 hover:bg-gold-500/10 transition-all focus:outline-none mt-2 w-max group">
+        <i data-lucide="globe" class="w-4 h-4 text-gold-400"></i>
+        <span class="text-gray-200">Language:</span>
+        <span class="lang-text text-gold-400">ID</span>
+      </button></div></div>
+</nav>
+
+<!-- ======================== PAGE HERO ======================== -->
+<section class="hero-bg relative min-h-[60vh] flex items-center justify-center overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920&q=80');">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-900/85 via-navy-900/70 to-navy-900/90"></div>
+  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20"><span class="inline-block gold-text text-sm font-semibold tracking-[.25em] uppercase mb-5 animate-fade-in" data-i18n="contact.hero.badge">Get In Touch</span><h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight mb-6" data-i18n="contact.hero.title">Contact <span class="gold-text">Us</span></h1><p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed" data-i18n="contact.hero.subtitle">Have a project in mind? Let's start a conversation about how we can bring your vision to life.</p></div></section>
+
+<!-- ======================== CONTACT SECTION ======================== -->
+<section id="contact-form" class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-5 gap-12 reveal">
+
+      <!-- Contact info -->
+      <div class="lg:col-span-2 space-y-8">
+        <div>
+          <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="contact.info.badge">Reach Us</span>
+          <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-6" data-i18n="contact.info.title">Let's Build Something Extraordinary</h2>
+          <div class="gold-line mb-6"></div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full border-2 border-gold-500 flex items-center justify-center text-gold-500 flex-shrink-0 hover:bg-gold-500 hover:text-white transition-colors"><i data-lucide="mail" class="w-5 h-5"></i></div>
+          <div><h4 class="font-semibold text-navy-900 mb-1" data-i18n="contact.info.email">Email</h4><a href="mailto:info@solidmegasukses.com" class="text-gray-600 hover:text-gold-500 transition-colors">info@solidmegasukses.com</a></div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full border-2 border-gold-500 flex items-center justify-center text-gold-500 flex-shrink-0 hover:bg-gold-500 hover:text-white transition-colors"><i data-lucide="phone" class="w-5 h-5"></i></div>
+          <div><h4 class="font-semibold text-navy-900 mb-1" data-i18n="contact.info.phone">Phone</h4><a href="tel:+6274712345" class="text-gray-600 hover:text-gold-500 transition-colors">+62 747 123 45</a></div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="w-12 h-12 rounded-full border-2 border-gold-500 flex items-center justify-center text-gold-500 flex-shrink-0 hover:bg-gold-500 hover:text-white transition-colors"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+          <div><h4 class="font-semibold text-navy-900 mb-1" data-i18n="contact.info.office">Office</h4><p class="text-gray-600" data-i18n="contact.info.address">Bintan Industrial Park<br />Bintan, Riau Islands<br />Kepulauan Riau, 29195 Indonesia</p></div>
+        </div>
+
+        <hr class="border-gray-200" />
+
+        <h4 class="font-semibold text-navy-900" data-i18n="contact.info.follow">Follow Us</h4>
+        <div class="flex gap-3">
+          <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+          <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+          <a href="#" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="message-circle" class="w-5 h-5"></i></a>
+        </div>
+
+        <div class="p-6 bg-white rounded-xl shadow-md border-l-4 border-gold-500">
+          <h4 class="font-semibold text-navy-900 mb-2" data-i18n="contact.info.hours">Business Hours</h4>
+          <ul class="text-sm text-gray-600 space-y-1">
+            <li data-i18n="contact.info.hours1">Monday — Friday: 08:00 — 17:00 WIB</li>
+            <li data-i18n="contact.info.hours2">Saturday: 09:00 — 14:00 WIB</li>
+            <li data-i18n="contact.info.hours3">Sunday: Closed</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <form id="contactForm" class="lg:col-span-3 bg-white rounded-2xl shadow-lg p-8 lg:p-10 space-y-6">
+        <div id="formFields">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.product">Which product category are you interested in?</label>
+            <select required class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all appearance-none bg-white">
+              <option value="" data-i18n="contact.form.option.default">Select a product...</option>
+              <option value="ffe" data-i18n="contact.form.option.ffe">FF&E &mdash; Furniture, Fixtures & Equipment</option>
+              <option value="ose" data-i18n="contact.form.option.ose">OS&E &mdash; Operating Supplies & Equipment</option>
+              <option value="beverage" data-i18n="contact.form.option.wine">Wine & Spirits / Premium Drinks</option>
+              <option value="multiple" data-i18n="contact.form.option.multiple">Multiple Products</option>
+            </select>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div><label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.name">Full Name</label><input type="text" required placeholder="John Smith" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.name" /></div>
+            <div><label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.company">Company</label><input type="text" required placeholder="Your company name" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.company" /></div>
+          </div>
+
+          <div class="grid sm:grid-cols-2 gap-6">
+            <div><label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.email">Email</label><input type="email" required placeholder="john@company.com" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.email" /></div>
+            <div><label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.phone">Phone</label><input type="tel" placeholder="+62 xxx xxxx xxxx" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.phone" /></div>
+          </div>
+
+          <div><label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.message">Project Details</label><textarea rows="5" required placeholder="Tell us about your project or requirements..." class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all resize-none" data-i18n="contact.form.placeholder.message"></textarea></div>
+
+          <button type="submit" class="gold-grad text-navy-900 font-bold px-8 py-3.5 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow w-full sm:w-auto" data-i18n="contact.form.submit">Send Message</button>
+        </div>
+        <div id="formSuccess" class="hidden text-center py-12">
+          <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-4"><i data-lucide="check-circle" class="w-8 h-8 text-green-600"></i></div>
+          <h3 class="text-2xl font-bold text-navy-900 mb-2" data-i18n="contact.success.title">Thank You!</h3>
+          <p class="text-gray-600" data-i18n="contact.success.text">We have received your message and will get back to you within 24 hours.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== MAP SECTION ======================== -->
+<section class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+    <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="contact.map.badge">Visit Us</span>
+    <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-6" data-i18n="contact.map.title">Our Location</h2>
+    <div class="gold-line mx-auto mt-4 mb-10"></div>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-10 text-base sm:text-lg" data-i18n="contact.map.desc">Headquartered in Bintan, Riau Islands &mdash; a pristine tropical paradise in Indonesia. We always welcome clients for face-to-face consultations.</p>
+    <a href="https://maps.google.com/?q=Bintan+Industrial+Park+Bintan+Riau+Islands+Indonesia" target="_blank" rel="noopener" class="inline-flex items-center gap-2 border-2 border-navy-900 text-navy-900 font-semibold px-6 py-3 rounded-lg hover:bg-navy-900 hover:text-white transition-colors"><i data-lucide="map-pin" class="w-4 h-4"></i> <span data-i18n="contact.map.btn">View on Google Maps</span></a>
+  </div>
+</section>
+
+<!-- ======================== FAQ ======================== -->
+<section class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+    <div class="text-center max-w-2xl mx-auto mb-12">
+      <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="contact.faq.badge">Got Questions?</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-4" data-i18n="contact.faq.title">Frequently Asked Questions</h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+
+    <div class="space-y-4" id="faq">
+      <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left text-navy-900 font-semibold" aria-expanded="false"><span data-i18n="contact.faq.q1">What is the typical lead time for FF&E orders?</span><i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300"></i></button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300"><div class="px-6 pb-5 text-gray-600 text-sm leading-relaxed" data-i18n="contact.faq.a1">Lead times vary by product and volume. Standard FF&E orders typically ship within 6–10 weeks. Custom pieces may require 12–16 weeks. OS&E and bottled goods are generally available within 2–4 weeks. We provide real-time updates and expedited options for urgent projects.</div></div>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left text-navy-900 font-semibold" aria-expanded="false"><span data-i18n="contact.faq.q2">Do you offer samples before placing a bulk order?</span><i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300"></i></button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300"><div class="px-6 pb-5 text-gray-600 text-sm leading-relaxed" data-i18n="contact.faq.a2">Absolutely. We encourage clients to request samples of linens, tableware, glassware, and furniture finishes before committing. Sample delivery typically takes 5–7 business days. Wine & Spirits portfolio tastings can be arranged on request.</div></div>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left text-navy-900 font-semibold" aria-expanded="false"><span data-i18n="contact.faq.q3">Which regions do you serve?</span><i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300"></i></button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300"><div class="px-6 pb-5 text-gray-600 text-sm leading-relaxed" data-i18n="contact.faq.a3">We serve clients across multiple regions. Our logistics network supports both sea and air freight, with warehousing facilities for regional distribution.</div></div>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left text-navy-900 font-semibold" aria-expanded="false"><span data-i18n="contact.faq.q4">What is your minimum order value?</span><i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300"></i></button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300"><div class="px-6 pb-5 text-gray-600 text-sm leading-relaxed" data-i18n="contact.faq.a4">For first-time clients, the minimum order is USD 2,500 per product category. For established partners, there is no minimum — we tailor order quantities to project scope. Contact our sales team for a personalized quote.</div></div>
+      </div>
+
+      <div class="faq-item bg-white rounded-xl shadow-sm overflow-hidden">
+        <button class="faq-toggle w-full flex items-center justify-between px-6 py-5 text-left text-navy-900 font-semibold" aria-expanded="false"><span data-i18n="contact.faq.q5">Can you provide custom-branded items?</span><i data-lucide="chevron-down" class="w-5 h-5 text-gold-500 flex-shrink-0 transition-transform duration-300"></i></button>
+        <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300"><div class="px-6 pb-5 text-gray-600 text-sm leading-relaxed" data-i18n="contact.faq.a5">Yes. We offer full customization for FF&E (bespoke furniture, upholstery) and OS&E (embroidered linens, monogrammed tableware). Our design team collaborates with your specifications to create signature pieces that reflect your brand identity.</div></div>
+      </div>
+    </div>
+
+    <p class="text-center text-gray-500 text-sm mt-10" data-i18n="contact.faq.footer">Still have questions? <a href="#contact-form" class="text-gold-600 font-semibold hover:underline">Reach out to our team</a> and we'll get back to you within 24 hours.</p>
+  </div>
+</section>
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="bg-navy-900 border-t border-gold-500/10"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10"><div><a href="index.html" class="flex items-center gap-2 mb-4"><span class="w-8 h-8 rounded-lg gold-grad flex items-center justify-center"><i data-lucide="building-2" class="w-4 h-4 text-navy-900"></i></span><span class="text-white font-heading font-semibold">Solid Mega Sukses</span></a><p class="text-gray-400 text-sm leading-relaxed mb-5">Premium B2B hospitality supply partner &mdash; FF&E, OS&E & Wine & Spirits.</p><div class="flex gap-3"><a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a><a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a><a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="message-circle" class="w-4 h-4"></i></a></div></div><div><h4 class="text-white font-semibold mb-4">Quick Links</h4><ul class="space-y-2 text-sm"><li><a href="index.html" class="text-gray-400 hover:text-gold-400 transition-colors">Home</a></li><li><a href="about.html" class="text-gray-400 hover:text-gold-400 transition-colors">About Us</a></li><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">Our Products</a></li><li><a href="partners.html" class="text-gray-400 hover:text-gold-400 transition-colors">Partners</a></li><li><a href="contact.html" class="text-gray-400 hover:text-gold-400 transition-colors">Contact</a></li></ul></div><div><h4 class="text-white font-semibold mb-4">Products</h4><ul class="space-y-2 text-sm"><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">FF&E &mdash; Furniture & Fixtures</a></li><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">OS&E &mdash; Operating Supplies</a></li><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">Wine & Spirits</a></li></ul></div><div><h4 class="text-white font-semibold mb-4" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-gray-400"><li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-gold-500"></i><a href="mailto:info@solidmegasukses.com" class="hover:text-gold-400 transition-colors">info@solidmegasukses.com</a></li><li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-gold-500"></i><a href="tel:+6274712345" class="hover:text-gold-400 transition-colors">+62 747 123 45</a></li><li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500 mt-0.5"></i><span>Bintan, Riau Islands, Indonesia</span></li></ul></div></div><div class="border-t border-white/10 mt-10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500"><p>&copy; 2026 Solid Mega Sukses. All rights reserved.</p><p>Premium Hospitality B2B Supply Solutions</p></div></div></footer>
+<script src="script.js?v=2"></script>
+</body>
+</html>
+
+

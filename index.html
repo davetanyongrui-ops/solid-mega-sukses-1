@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solid Mega Sukses — Premium Hospitality Supply Partner</title>
+  <meta name="description" content="Your trusted B2B partner for premium FF&E, OS&E, and fine beverage distribution for the world's finest hotels, resorts, restaurants, and bars." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:     { 900:'#0a1628', 800:'#0f2140', 700:'#132d5e', 600:'#1a3a7a', 500:'#2552a8' },
+            gold:     { 500:'#c9a84c', 400:'#dfc06a', 300:'#e8d296' },
+            charcoal: { 900:'#1a1a2e', 800:'#22223b', 700:'#2d2d4a' }
+          },
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            body:    ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts — Playfair Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Shared Stylesheet -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:title" content="Solid Mega Sukses — Premium Hospitality Supply Partner" />
+  <meta property="og:description" content="Your trusted B2B partner for premium FF&E, OS&E, and fine beverage distribution for the world's finest hotels, resorts, restaurants, and bars." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://solidmegasukses.com" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="bg-white text-charcoal-900 antialiased">
+
+<!-- ======================== NAVBAR ======================== -->
+<nav id="navbar" class="fixed top-0 inset-x-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/20 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-[72px]">
+
+    <!-- Logo -->
+    <a href="index.html" class="flex items-center gap-2">
+      <span class="w-9 h-9 rounded-lg gold-grad flex items-center justify-center">
+        <i data-lucide="building-2" class="w-5 h-5 text-navy-900"></i>
+      </span>
+      <span class="text-white font-heading font-semibold text-lg tracking-wide hidden sm:block">Solid Mega Sukses</span>
+    </a>
+
+    <!-- Desktop links -->
+    <div class="hidden lg:flex items-center gap-8">
+      <a href="index.html" class="text-gold-300/80 hover:text-gold-400 text-sm font-medium transition-colors" aria-current="page" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.about">About Us</a>
+      <a href="divisions.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.products">Our Products</a>
+      <a href="partners.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.partners">Partners</a>
+      <a href="contact.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.contact">Contact</a>
+      <button class="lang-btn flex items-center gap-2 px-3 py-1.5 text-sm font-semibold rounded-full border border-gold-500/50 hover:bg-gold-500/10 transition-all focus:outline-none group">
+        <i data-lucide="globe" class="w-4 h-4 text-gold-400 group-hover:animate-pulse"></i>
+        <span class="text-gray-300">Lang:</span>
+        <span class="lang-text text-gold-400">ID</span>
+      </button>
+      <a href="contact.html" class="gold-grad text-navy-900 font-semibold text-sm px-5 py-2.5 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow ml-2" data-i18n="nav.quote">Request a Quote</a>
+    </div>
+
+    <!-- Mobile hamburger -->
+    <button id="menuBtn" class="lg:hidden text-white p-1">
+      <i data-lucide="menu" class="w-6 h-6"></i>
+    </button>
+  </div>
+
+  <!-- Mobile menu -->
+  <div id="mobMenu" class="lg:hidden bg-navy-800 border-t border-gold-500/10">
+    <div class="flex flex-col gap-1 px-4 py-3">
+      <a href="index.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.home">Home</a>
+      <a href="about.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.about">About Us</a>
+      <a href="divisions.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.products">Our Products</a>
+      <a href="partners.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.partners">Partners</a>
+      <a href="contact.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.contact">Contact</a>
+      <button class="lang-btn flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-full border border-gold-500/50 hover:bg-gold-500/10 transition-all focus:outline-none mt-2 w-max group">
+        <i data-lucide="globe" class="w-4 h-4 text-gold-400"></i>
+        <span class="text-gray-200">Language:</span>
+        <span class="lang-text text-gold-400">ID</span>
+      </button>
+      <a href="contact.html" class="gold-grad text-navy-900 font-semibold text-sm px-5 py-2.5 rounded-lg text-center mt-1" data-i18n="nav.quote">Request a Quote</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ======================== HERO ======================== -->
+<section id="home" class="hero-bg relative min-h-screen flex items-center justify-center overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1920&q=80');">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-900/85 via-navy-900/70 to-navy-900/90"></div>
+
+  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20">
+    <span class="inline-block gold-text text-sm font-semibold tracking-[.25em] uppercase mb-5 animate-fade-in" data-i18n="index.hero.badge">Premium B2B Hospitality Supply</span>
+
+    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight mb-6" data-i18n="index.hero.title">
+      Elevating <em class="not-italic gold-text">Hospitality Spaces</em><br />Experiences.
+    </h1>
+
+    <p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed" data-i18n="index.hero.subtitle">
+      Your trusted B2B partner for premium FF&E, OS&E, and fine beverage distribution — delivering complete supply solutions to the world's finest hotels, resorts, restaurants, and bars.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="divisions.html" class="gold-grad text-navy-900 font-semibold px-8 py-3.5 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow text-center w-full sm:w-auto" data-i18n="index.hero.btn1">Explore Our Products</a>
+      <a href="contact.html" class="border border-gold-500/40 text-gold-400 hover:bg-gold-500/10 font-semibold px-8 py-3.5 rounded-lg transition-all text-center w-full sm:w-auto" data-i18n="index.hero.btn2">Contact Us</a>
+    </div>
+
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce" style="animation: bounce 2s ease-in-out infinite;">
+      <i data-lucide="chevron-down" class="w-6 h-6 text-gold-400"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== ABOUT US (teaser) ======================== -->
+<section id="about" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center reveal">
+
+      <div class="relative">
+        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Luxury hotel lobby with bespoke furniture and designer interior elements" class="rounded-2xl shadow-xl w-full object-cover h-[420px]" loading="lazy" />
+        <div class="absolute -bottom-6 -right-6 gold-grad p-5 rounded-xl shadow-lg hidden sm:block">
+          <p class="text-navy-900 font-heading font-bold text-3xl">15+</p>
+          <p class="text-navy-800 text-sm font-medium" data-i18n="index.stat1">Years of Excellence</p>
+        </div>
+      </div>
+
+      <div>
+        <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="index.about.badge">About Us</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-6" data-i18n="index.about.title">Delivering Complete Supply Solutions for the Hospitality Sector</h2>
+        <div class="gold-line mb-6"></div>
+
+        <p class="text-gray-600 leading-relaxed mb-5 text-base sm:text-lg" data-i18n="index.about.p1">
+          Solid Mega Sukses is a premier B2B supplier serving the global hospitality industry. From luxury five-star hotels to boutique resorts, from high-end restaurants to rooftop bars — we provide end-to-end supply solutions that bring visionary spaces to life.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-8 text-base sm:text-lg" data-i18n="index.about.p2">
+          Headquartered in Bintan, Riau Islands, Indonesia, we combine reliability, quality assurance, and deep industry expertise with an extensive network of trusted manufacturers and artisans. Every project — no matter the scale — is delivered on time and above expectation.
+        </p>
+
+        <a href="about.html" class="inline-flex items-center gap-2 text-gold-500 font-semibold hover:text-navy-700 transition-colors group/link mb-8" data-i18n="index.about.btn">
+          Learn More About Us <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+        </a>
+
+        <div class="grid grid-cols-3 gap-4">
+          <div class="text-center p-4 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <p class="font-heading font-bold text-2xl gold-text" data-value="500">0+</p>
+            <p class="text-xs text-gray-500 mt-1" data-i18n="index.stat2">Projects Delivered</p>
+          </div>
+          <div class="text-center p-4 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <p class="font-heading font-bold text-2xl gold-text" data-value="120">0+</p>
+            <p class="text-xs text-gray-500 mt-1" data-i18n="index.stat3">Global Partners</p>
+          </div>
+          <div class="text-center p-4 bg-gray-50 rounded-xl shadow-sm hover:shadow-md transition-shadow">
+            <p class="font-heading font-bold text-2xl gold-text" data-value="3">0</p>
+            <p class="text-xs text-gray-500 mt-1" data-i18n="index.stat4">Core Products</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== OUR DIVISIONS ======================== -->
+<section id="divisions" class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="index.products.badge">Our Products</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-4" data-i18n="index.products.title">Three Pillars of Hospitality Supply</h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mt-14 reveal">
+
+      <!-- FF&E -->
+      <div class="div-card bg-white rounded-2xl shadow-md border border-transparent overflow-hidden group">
+        <div class="img-wrap"><img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=600&q=80" alt="Luxury bespoke hotel furniture crafted with premium materials for elegant interior spaces" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
+        <div class="p-7">
+          <span class="inline-block px-3 py-1 gold-grad text-navy-900 text-xs font-bold rounded-full mb-4" data-i18n="index.products.card1.badge">FF&E</span>
+          <h3 class="text-xl font-bold text-navy-900 mb-3" data-i18n="index.products.card1.title">Furniture, Fixtures & Equipment</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5" data-i18n="index.products.card1.desc">Bespoke furniture, designer lighting, architectural fixtures, and custom interior components — sourced from the finest manufacturers to match your project's vision.</p>
+          <a href="divisions.html" class="inline-flex items-center gap-1 text-sm font-semibold text-gold-500 hover:text-navy-700 transition-colors group/link" data-i18n="index.products.card1.btn">
+            Learn More <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- OS&E -->
+      <div class="div-card bg-white rounded-2xl shadow-md border border-transparent overflow-hidden group">
+        <div class="img-wrap"><img src="https://images.unsplash.com/photo-1687816042409-a3b2e2da858f?auto=format&fit=crop&w=600&q=80" alt="Premium hotel amenities with folded towels and quality linens for luxury hospitality" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
+        <div class="p-7">
+          <span class="inline-block px-3 py-1 gold-grad text-navy-900 text-xs font-bold rounded-full mb-4" data-i18n="index.products.card2.badge">OS&E</span>
+          <h3 class="text-xl font-bold text-navy-900 mb-3" data-i18n="index.products.card2.title">Operating Supplies & Equipment</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5" data-i18n="index.products.card2.desc">Premium linens, crystal glassware, designer cutlery, kitchen equipment, and daily operational supplies — everything needed to keep your property running flawlessly.</p>
+          <a href="divisions.html" class="inline-flex items-center gap-1 text-sm font-semibold text-gold-500 hover:text-navy-700 transition-colors group/link" data-i18n="index.products.card2.btn">
+            Learn More <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+
+
+
+      <!-- Premium Beverages -->
+      <div class="div-card bg-white rounded-2xl shadow-md border border-transparent overflow-hidden group">
+        <div class="img-wrap"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" alt="Curated wine cellar with premium bottles showcasing luxury hospitality beverage programs and fine liquor collections" class="w-full h-52 object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" /></div>
+        <div class="p-7">
+          <span class="inline-block px-3 py-1 gold-grad text-navy-900 text-xs font-bold rounded-full mb-4" data-i18n="index.products.card3.badge">Premium Drinks</span>
+          <h3 class="text-xl font-bold text-navy-900 mb-3" data-i18n="index.products.card3.title">Wine & Spirits</h3>
+          <p class="text-gray-600 text-sm leading-relaxed mb-5" data-i18n="index.products.card3.desc">Globally sourced premium wines, fine liquors, craft spirits, and curated beverages — hand-selected for bars, restaurants, and hotel minibar programs worldwide.</p>
+          <a href="divisions.html" class="inline-flex items-center gap-1 text-sm font-semibold text-gold-500 hover:text-navy-700 transition-colors group/link" data-i18n="index.products.card3.btn">
+            Learn More <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-14 reveal">
+      <a href="divisions.html" class="inline-flex items-center gap-2 border-2 border-navy-900 text-navy-900 font-semibold px-6 py-3 rounded-lg hover:bg-navy-900 hover:text-white transition-colors" data-i18n="index.products.viewall">
+        View All Products <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== WHY CHOOSE US ======================== -->
+<section id="why" class="py-20 lg:py-28 navy-grad relative overflow-hidden">
+  <svg class="absolute inset-0 opacity-[.03]" width="100%" height="100%">
+    <pattern id="p" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="30" cy="30" r="1.5" fill="#fff"/></pattern>
+    <rect width="100%" height="100%" fill="url(#p)"/>
+  </svg>
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="index.why.badge">Why Choose Us</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-4" data-i18n="index.why.title">Built on Trust, Driven by Excellence</h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-14 reveal">
+
+      <div class="feat-card text-center p-6 rounded-2xl hover:bg-white/5 transition-colors">
+        <div class="feat-icon mx-auto mb-5"><i data-lucide="truck" class="w-7 h-7"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2" data-i18n="index.why.card1.title">End-to-End Sourcing</h3>
+        <p class="text-gray-400 text-sm leading-relaxed" data-i18n="index.why.card1.desc">From manufacturer selection to door-to-door delivery — one seamless partner for every supply need.</p>
+      </div>
+
+      <div class="feat-card text-center p-6 rounded-2xl hover:bg-white/5 transition-colors">
+        <div class="feat-icon mx-auto mb-5"><i data-lucide="award" class="w-7 h-7"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2" data-i18n="index.why.card2.title">Premium Quality Guarantee</h3>
+        <p class="text-gray-400 text-sm leading-relaxed" data-i18n="index.why.card2.desc">Every product passes rigorous quality checkpoints to meet five-star hospitality standards.</p>
+      </div>
+
+      <div class="feat-card text-center p-6 rounded-2xl hover:bg-white/5 transition-colors">
+        <div class="feat-icon mx-auto mb-5"><i data-lucide="map-pin" class="w-7 h-7"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2" data-i18n="index.why.card3.title">Reliable Logistics</h3>
+        <p class="text-gray-400 text-sm leading-relaxed" data-i18n="index.why.card3.desc">Proven supply chain and logistics expertise ensuring on-time delivery across any destination.</p>
+      </div>
+
+      <div class="feat-card text-center p-6 rounded-2xl hover:bg-white/5 transition-colors">
+        <div class="feat-icon mx-auto mb-5"><i data-lucide="users" class="w-7 h-7"></i></div>
+        <h3 class="text-lg font-bold text-white mb-2" data-i18n="index.why.card4.title">Industry Expertise</h3>
+        <p class="text-gray-400 text-sm leading-relaxed" data-i18n="index.why.card4.desc">15+ years specializing in hospitality — we understand the unique demands of your industry.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== PARTNERS / BRANDS ======================== -->
+<section id="partners" class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+
+    <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="index.partners.badge">Trusted Partners</span>
+    <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-4" data-i18n="index.partners.title">Proudly Serving Industry Leaders</h2>
+    <div class="gold-line mx-auto mt-4 mb-14"></div>
+
+    <div class="flex flex-wrap items-center justify-center gap-x-12 gap-y-8 reveal">
+      <span class="font-heading text-xl sm:text-2xl font-bold text-gray-400 hover:text-gold-500 transition-colors uppercase tracking-widest cursor-default">Marriott</span>
+      <span class="font-heading text-xl sm:text-2xl font-bold text-gray-400 hover:text-gold-500 transition-colors uppercase tracking-widest cursor-default">Hilton</span>
+      <span class="font-heading text-xl sm:text-2xl font-bold text-gray-400 hover:text-gold-500 transition-colors uppercase tracking-widest cursor-default">Accor</span>
+      <span class="font-heading text-xl sm:text-2xl font-bold text-gray-400 hover:text-gold-500 transition-colors uppercase tracking-widest cursor-default">Four Seasons</span>
+      <span class="font-heading text-xl sm:text-2xl font-bold text-gray-400 hover:text-gold-500 transition-colors uppercase tracking-widest cursor-default">The Ritz-Carlton</span>
+    </div>
+
+    <p class="text-gray-400 text-sm mt-10" data-i18n="index.partners.sub">And many more luxury brands worldwide.</p>
+  </div>
+</section>
+
+<!-- ======================== TESTIMONIALS ======================== -->
+<section class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
+
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="index.testi.badge">Client Voices</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-4" data-i18n="index.testi.title">Trusted by Industry Leaders</h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 p-8 text-center">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" alt="Client portrait" class="w-20 h-20 rounded-full object-cover mx-auto mb-4 shadow-md" loading="lazy" />
+        <div class="flex justify-center gap-1 mb-4"><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i></div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6 italic" data-i18n="index.testi.q1">&ldquo;Solid Mega Sukses delivered exceptional FF&E for our flagship resort. Every piece exceeded expectations — on time and within budget.&rdquo;</p>
+        <h4 class="font-heading font-bold text-navy-900 text-base" data-i18n="index.testi.q1.name">James Mitchell</h4>
+        <p class="text-xs text-gray-400" data-i18n="index.testi.q1.role">Director of Procurement, Marriott International</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 p-8 text-center">
+        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=80" alt="Client portrait" class="w-20 h-20 rounded-full object-cover mx-auto mb-4 shadow-md" loading="lazy" />
+        <div class="flex justify-center gap-1 mb-4"><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i></div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6 italic" data-i18n="index.testi.q2">&ldquo;Their OS&E division transformed our restaurant operations. The quality of linens, glassware, and tableware is truly five-star.&rdquo;</p>
+        <h4 class="font-heading font-bold text-navy-900 text-base" data-i18n="index.testi.q2.name">Sofia Ramirez</h4>
+        <p class="text-xs text-gray-400" data-i18n="index.testi.q2.role">F&B Director, Four Seasons Resort</p>
+      </div>
+
+      <div class="bg-white rounded-2xl shadow-sm hover:shadow-lg transition-all duration-300 p-8 text-center">
+        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=150&q=80" alt="Client portrait" class="w-20 h-20 rounded-full object-cover mx-auto mb-4 shadow-md" loading="lazy" />
+        <div class="flex justify-center gap-1 mb-4"><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i><i data-lucide="star" class="w-4 h-4 text-gold-500"></i></div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6 italic" data-i18n="index.testi.q3">&ldquo;Their wine and spirits curation is unmatched. Our guests constantly compliment the selection, and logistics are seamless.&rdquo;</p>
+        <h4 class="font-heading font-bold text-navy-900 text-base" data-i18n="index.testi.q3.name">Kenji Tanaka</h4>
+        <p class="text-xs text-gray-400" data-i18n="index.testi.q3.role">Beverage Manager, The Ritz-Carlton</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======================== CONTACT (teaser) ======================== -->
+<section id="contact" class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="text-center max-w-2xl mx-auto reveal">
+      <span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="index.contact.badge">Contact Us</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-4" data-i18n="index.contact.title">Let's Build Something Extraordinary</h2>
+      <div class="gold-line mx-auto mt-4"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-12 mt-14 reveal">
+
+      <div class="lg:col-span-2 space-y-8">
+        <div class="flex items-start gap-4">
+          <div class="feat-icon flex-shrink-0 w-12 h-12 text-sm"><i data-lucide="mail" class="w-5 h-5"></i></div>
+          <div>
+            <h4 class="font-semibold text-navy-900 mb-1" data-i18n="index.contact.email">Email</h4>
+            <a href="mailto:info@solidmegasukses.com" class="text-gray-600 hover:text-gold-500 transition-colors">info@solidmegasukses.com</a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="feat-icon flex-shrink-0 w-12 h-12 text-sm"><i data-lucide="phone" class="w-5 h-5"></i></div>
+          <div>
+            <h4 class="font-semibold text-navy-900 mb-1" data-i18n="index.contact.phone">Phone</h4>
+            <a href="tel:+6274712345" class="text-gray-600 hover:text-gold-500 transition-colors">+62 747 123 45</a>
+          </div>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <div class="feat-icon flex-shrink-0 w-12 h-12 text-sm"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+          <div>
+            <h4 class="font-semibold text-navy-900 mb-1" data-i18n="index.contact.office">Office</h4>
+            <p class="text-gray-600" data-i18n="index.contact.address">Bintan Industrial Park<br />Bintan, Riau Islands<br />Kepulauan Riau, 29195 Indonesia</p>
+          </div>
+        </div>
+
+        <hr class="border-gray-200" />
+
+        <h4 class="font-semibold text-navy-900" data-i18n="index.contact.follow">Follow Us</h4>
+        <div class="flex gap-3">
+          <a href="#" aria-label="LinkedIn" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="linkedin" class="w-5 h-5"></i></a>
+          <a href="#" aria-label="Instagram" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+          <a href="#" aria-label="WhatsApp" class="w-10 h-10 rounded-full bg-navy-900 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="message-circle" class="w-5 h-5"></i></a>
+        </div>
+      </div>
+
+      <form class="lg:col-span-3 bg-white rounded-2xl shadow-lg p-8 lg:p-10 space-y-6" onsubmit="event.preventDefault(); alert('Thank you! We will get back to you within 24 hours.');">
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.name">Full Name</label>
+            <input type="text" required placeholder="John Smith" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.name" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.company">Company</label>
+            <input type="text" required placeholder="Your company name" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.company" />
+          </div>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-6">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.email">Email</label>
+            <input type="email" required placeholder="john@company.com" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.email" />
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.phone">Phone</label>
+            <input type="tel" placeholder="+62 xxx xxxx xxxx" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all" data-i18n="contact.form.placeholder.phone" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1" data-i18n="contact.form.label.message">Message</label>
+          <textarea rows="5" required placeholder="Tell us about your project or requirements…" class="w-full px-4 py-3 border border-gray-200 rounded-lg focus:ring-2 focus:ring-gold-500/40 focus:border-gold-500 outline-none transition-all resize-none" data-i18n="contact.form.placeholder.message"></textarea>
+        </div>
+
+        <button type="submit" class="gold-grad text-navy-900 font-bold px-8 py-3.5 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow w-full sm:w-auto" data-i18n="contact.form.submit">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="bg-navy-900 border-t border-gold-500/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+      <div>
+        <a href="index.html" class="flex items-center gap-2 mb-4">
+          <span class="w-8 h-8 rounded-lg gold-grad flex items-center justify-center"><i data-lucide="building-2" class="w-4 h-4 text-navy-900"></i></span>
+          <span class="text-white font-heading font-semibold">Solid Mega Sukses</span>
+        </a>
+          <p class="text-gray-400 text-sm leading-relaxed mb-5" data-i18n="footer.tagline">Premium B2B hospitality supply partner — FF&E, OS&E & Wine & Spirits.</p>
+        <div class="flex gap-3">
+          <a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+          <a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+          <a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="message-circle" class="w-4 h-4"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-4" data-i18n="footer.quicklinks">Quick Links</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="nav.home">Home</a></li>
+          <li><a href="about.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="nav.about">About Us</a></li>
+          <li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="nav.products">Our Products</a></li>
+          <li><a href="partners.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="nav.partners">Partners</a></li>
+          <li><a href="contact.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="nav.contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-4" data-i18n="footer.products">Products</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="footer.ffe">FF&E — Furniture & Fixtures</a></li>
+          <li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="footer.ose">OS&E — Operating Supplies</a></li>
+
+          <li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors" data-i18n="footer.wine">Wine & Spirits</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-white font-semibold mb-4" data-i18n="footer.contact">Contact</h4>
+        <ul class="space-y-2 text-sm text-gray-400">
+          <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-gold-500"></i><a href="mailto:info@solidmegasukses.com" class="hover:text-gold-400 transition-colors">info@solidmegasukses.com</a></li>
+          <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-gold-500"></i><a href="tel:+6274712345" class="hover:text-gold-400 transition-colors">+62 747 123 45</a></li>
+          <li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500 mt-0.5"></i><span>Bintan, Riau Islands, Indonesia</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 mt-10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500">
+      <p data-i18n="footer.copyright">&copy; 2026 Solid Mega Sukses. All rights reserved.</p>
+      <p data-i18n="footer.bottom">Premium Hospitality B2B Supply Solutions</p>
+    </div>
+  </div>
+</footer>
+
+<script src="translations.js?v=2"></script>
+<script src="script.js?v=2"></script>
+</body>
+</html>

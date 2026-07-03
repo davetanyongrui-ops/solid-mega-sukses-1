@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Products &mdash; Solid Mega Sukses</title>
+  <meta name="description" content="Explore Solid Mega Sukses three core product lines: FF&E Furniture Fixtures Equipment, OS&E Operating Supplies Equipment, and Wine & Spirits premium beverage distribution." />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:     { 900:'#0a1628', 800:'#0f2140', 700:'#132d5e', 600:'#1a3a7a', 500:'#2552a8' },
+            gold:     { 500:'#c9a84c', 400:'#dfc06a', 300:'#e8d296' },
+            charcoal: { 900:'#1a1a2e', 800:'#22223b', 700:'#2d2d4a' }
+          },
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            body:    ['"Inter"', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta property="og:title" content="Our Products &mdash; Solid Mega Sukses" />
+  <meta property="og:description" content="Explore Solid Mega Sukses three core product lines: FF&E Furniture Fixtures Equipment, OS&E Operating Supplies Equipment, and Wine & Spirits premium beverage distribution." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://solidmegasukses.com/divisions.html" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1200&q=80" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-white text-charcoal-900 antialiased">
+
+<!-- ======================== NAVBAR ======================== -->
+<nav id="navbar" class="fixed top-0 inset-x-0 z-50 bg-navy-900/95 backdrop-blur-md border-b border-gold-500/20 transition-all duration-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-[72px]">
+    <a href="index.html" class="flex items-center gap-2"><span class="w-9 h-9 rounded-lg gold-grad flex items-center justify-center"><i data-lucide="building-2" class="w-5 h-5 text-navy-900"></i></span><span class="text-white font-heading font-semibold text-lg tracking-wide hidden sm:block">Solid Mega Sukses</span></a>
+    <div class="hidden lg:flex items-center gap-8"><a href="index.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.home">Home</a><a href="about.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.about">About Us</a><a href="divisions.html" class="text-white text-sm font-semibold border-b-2 border-gold-500 pb-0.5" aria-current="page" data-i18n="nav.products">Our Products</a><a href="partners.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.partners">Partners</a><a href="contact.html" class="text-gray-300 hover:text-gold-400 text-sm font-medium transition-colors" data-i18n="nav.contact">Contact</a><button class="lang-btn flex items-center gap-2 px-3 py-1.5 text-sm font-semibold rounded-full border border-gold-500/50 hover:bg-gold-500/10 transition-all focus:outline-none group">
+        <i data-lucide="globe" class="w-4 h-4 text-gold-400 group-hover:animate-pulse"></i>
+        <span class="text-gray-300">Lang:</span>
+        <span class="lang-text text-gold-400">ID</span>
+      </button><a href="contact.html" class="gold-grad text-navy-900 font-semibold text-sm px-5 py-2.5 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow ml-2" data-i18n="nav.quote">Request a Quote</a></div>
+    <button id="menuBtn" class="lg:hidden text-white p-1"><i data-lucide="menu" class="w-6 h-6"></i></button>
+  </div>
+  <div id="mobMenu" class="lg:hidden bg-navy-800 border-t border-gold-500/10"><div class="flex flex-col gap-1 px-4 py-3"><a href="index.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.home">Home</a><a href="about.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.about">About Us</a><a href="divisions.html" class="text-white py-2 text-sm font-semibold border-b border-gold-500/30" data-i18n="nav.products">Our Products</a><a href="partners.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.partners">Partners</a><a href="contact.html" class="text-gray-200 hover:text-gold-400 py-2 text-sm font-medium transition-colors" data-i18n="nav.contact">Contact</a><button class="lang-btn flex items-center gap-2 px-4 py-2 text-sm font-semibold rounded-full border border-gold-500/50 hover:bg-gold-500/10 transition-all focus:outline-none mt-2 w-max group">
+        <i data-lucide="globe" class="w-4 h-4 text-gold-400"></i>
+        <span class="text-gray-200">Language:</span>
+        <span class="lang-text text-gold-400">ID</span>
+      </button><a href="contact.html" class="gold-grad text-navy-900 font-semibold text-sm px-5 py-2.5 rounded-lg text-center mt-1" data-i18n="nav.quote">Request a Quote</a></div></div>
+</nav>
+
+<!-- ======================== PAGE HERO ======================== -->
+<section class="hero-bg relative min-h-[60vh] flex items-center justify-center overflow-hidden" style="background-image: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=1920&q=80');">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-900/85 via-navy-900/70 to-navy-900/90"></div>
+  <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-20"><span class="inline-block gold-text text-sm font-semibold tracking-[.25em] uppercase mb-5 animate-fade-in" data-i18n="divs.hero.badge">What We Offer</span><h1 class="text-4xl sm:text-5xl md:text-6xl font-bold text-white leading-tight mb-6" data-i18n="divs.hero.title">Our <span class="gold-text">Products</span></h1><p class="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed" data-i18n="divs.hero.subtitle">Three specialized product lines working in harmony to deliver complete hospitality supply solutions &mdash; from furniture and fixtures to premium wines and spirits.</p></div></section>
+
+<!-- ======================== FF&E ======================== -->
+<section class="py-20 lg:py-28 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center reveal">
+      <div><span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="divs.ffe.badge">Product 1</span><h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-6" data-i18n="divs.ffe.title">Furniture, Fixtures & Equipment <span class="gold-text">(FF&E)</span></h2><div class="gold-line mb-6"></div><p class="text-gray-600 leading-relaxed mb-5 text-base sm:text-lg" data-i18n="divs.ffe.p1">Our FF&E product line is the cornerstone of our business. We supply bespoke furniture, designer lighting, architectural fixtures, custom joinery, and interior components sourced from the finest manufacturers worldwide.</p><p class="text-gray-600 leading-relaxed mb-8 text-base sm:text-lg" data-i18n="divs.ffe.p2">Every piece is selected with a keen eye for design excellence and durability &mdash; ensuring your spaces look extraordinary today and maintain that standard for years to come.</p><ul class="space-y-3 mb-8"><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ffe.li1">Bespoke & custom furniture for hotels & resorts</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ffe.li2">Designer lighting & chandeliers</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ffe.li3">Architectural fixtures & millwork</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ffe.li4">Outdoor & poolside furniture collections</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ffe.li5">Decorative mirrors, screens & art installations</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ffe.li6">Reception & lobby statement pieces</span></li></ul><a href="contact.html" class="inline-flex items-center gap-2 gold-grad text-navy-900 font-semibold px-6 py-3 rounded-lg shadow-md hover:shadow-gold-500/30 transition-shadow" data-i18n="divs.ffe.btn"><i data-lucide="arrow-right" class="w-4 h-4"></i> Request FF&E Catalog</a></div>
+      <div><img src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=800&q=80" alt="Luxury bespoke hotel furniture crafted with premium materials for elegant interior spaces" class="rounded-2xl shadow-xl w-full object-cover h-[480px]" loading="lazy" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== OS&E ======================== -->
+<section class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center reveal">
+      <div class="order-2 lg:order-1"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="Premium table setting with elegant glassware and designer cutlery for luxury hospitality" class="rounded-2xl shadow-xl w-full object-cover h-[480px]" loading="lazy" /></div>
+      <div class="order-1 lg:order-2"><span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="divs.ose.badge">Product 2</span><h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-6" data-i18n="divs.ose.title">Operating Supplies & Equipment <span class="gold-text">(OS&E)</span></h2><div class="gold-line mb-6"></div><p class="text-gray-600 leading-relaxed mb-5 text-base sm:text-lg" data-i18n="divs.ose.p1">Your property runs on the details. Our OS&E product line provides premium operational essentials &mdash; from luxury linens and crystal glassware to professional kitchen equipment, tableware, and daily-use supplies.</p><p class="text-gray-600 leading-relaxed mb-8 text-base sm:text-lg" data-i18n="divs.ose.p2">We understand that in hospitality, every interaction with a guest matters. That's why every OS&E item we supply must pass our quality benchmark &mdash; because even the smallest detail affects the overall experience.</p><ul class="space-y-3 mb-8"><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ose.li1">Luxury linen & textile collections</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ose.li2">Crystal glassware & designer tableware</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ose.li3">Professional kitchen equipment</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ose.li4">Bathroom amenities & guest room essentials</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ose.li5">Table linens, napkins & placemats</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm" data-i18n="divs.ose.li6">Housekeeping & operational consumables</span></li></ul><a href="contact.html" class="inline-flex items-center gap-2 gold-grad text-navy-900 font-semibold px-6 py-3 rounded-lg shadow-md hover:shadow-gold-500/30 transition-shadow" data-i18n="divs.ose.btn"><i data-lucide="arrow-right" class="w-4 h-4"></i> Request OS&E Catalog</a></div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- ======================== WINE & SPIRITS ======================== -->
+<section class="py-20 lg:py-28 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center reveal">
+      <div class="order-2 lg:order-1"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="Curated wine cellar with premium bottles showcasing luxury hospitality beverage programs and fine liquor collections" class="rounded-2xl shadow-xl w-full object-cover h-[480px]" loading="lazy" /></div>
+      <div class="order-1 lg:order-2"><span class="gold-text text-xs font-semibold tracking-[.25em] uppercase" data-i18n="divs.wine.badge">Product 3</span><h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-2 mb-6" data-i18n="divs.wine.title">Wine & Spirits <span class="gold-text">(Premium Beverages)</span></h2><div class="gold-line mb-6"></div><p class="text-gray-600 leading-relaxed mb-5 text-base sm:text-lg" data-i18n="divs.wine.p1">Our beverage product line curates globally-sourced premium wines, fine liquors, craft spirits, and specialty beverages &mdash; hand-picked for bars, restaurants, hotel minibars, and private collections.</p><p class="text-gray-600 leading-relaxed mb-8 text-base sm:text-lg" data-i18n="divs.wine.p2">From single-malt whiskey to grand crus, from rare craft spirits to artisanal coffee blends, we bring the world's finest beverages directly to your hospitality operation. We also supply premium non-alcoholic alternatives including craft sodas, artisanal mocktails, and functional wellness drinks.</p><ul class="space-y-3 mb-8"><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm">Premium wines &mdash; Red, white, rosÃ© & sparkling from around the world</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm">Fine liquors &mdash; Rare whiskey, bourbon, cognac & aged rum collections</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm">Craft spirits &mdash; Craft gin, tequila mezanil & artisanal vodka</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm">Curated cocktail & mixology programs with exclusive bitters & syrups</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm">Specialty coffee & tea &mdash; Single-origin beans, premium matcha & loose leaf collections</span></li><li class="flex items-start gap-3"><i data-lucide="check-circle" class="w-5 h-5 text-gold-500 mt-0.5 flex-shrink-0"></i><span class="text-gray-700 text-sm">Non-alcoholic &mdash; Artisanal mocktails, craft sodas & functional wellness drinks</span></li></ul><a href="contact.html" class="inline-flex items-center gap-2 gold-grad text-navy-900 font-semibold px-6 py-3 rounded-lg shadow-md hover:shadow-gold-500/30 transition-shadow"><i data-lucide="arrow-right" class="w-4 h-4"></i> Request Beverage Catalog</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================== CTA SECTION ======================== -->
+<section class="py-20 lg:py-28 navy-grad relative overflow-hidden"><svg class="absolute inset-0 opacity-[.03]" width="100%" height="100%"><pattern id="p" width="60" height="60" patternUnits="userSpaceOnUse"><circle cx="30" cy="30" r="1.5" fill="#fff"/></pattern><rect width="100%" height="100%" fill="url(#p)"/></svg><div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 reveal"><span class="gold-text text-xs font-semibold tracking-[.25em] uppercase">Ready to Get Started?</span><h2 class="text-3xl sm:text-4xl font-bold text-white mt-2 mb-6">Let's Discuss Your Next Project</h2><p class="text-gray-300 max-w-2xl mx-auto mb-10 leading-relaxed text-base sm:text-lg">Whether you're outfitting a new property or refreshing an existing one, our team is ready to provide tailored solutions across every division.</p><a href="contact.html" class="gold-grad text-navy-900 font-bold px-8 py-4 rounded-lg shadow-lg hover:shadow-gold-500/30 transition-shadow inline-block">Request a Quote</a></div></section>
+
+<!-- ======================== FOOTER ======================== -->
+<footer class="bg-navy-900 border-t border-gold-500/10"><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10"><div><a href="index.html" class="flex items-center gap-2 mb-4"><span class="w-8 h-8 rounded-lg gold-grad flex items-center justify-center"><i data-lucide="building-2" class="w-4 h-4 text-navy-900"></i></span><span class="text-white font-heading font-semibold">Solid Mega Sukses</span></a><p class="text-gray-400 text-sm leading-relaxed mb-5">Premium B2B hospitality supply partner &mdash; FF&E, OS&E & Wine & Spirits.</p><div class="flex gap-3"><a href="#" aria-label="LinkedIn" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="linkedin" class="w-4 h-4"></i></a><a href="#" aria-label="Instagram" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a><a href="#" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-white/10 flex items-center justify-center text-gold-400 hover:bg-gold-500 hover:text-navy-900 transition-colors"><i data-lucide="message-circle" class="w-4 h-4"></i></a></div></div><div><h4 class="text-white font-semibold mb-4">Quick Links</h4><ul class="space-y-2 text-sm"><li><a href="index.html" class="text-gray-400 hover:text-gold-400 transition-colors">Home</a></li><li><a href="about.html" class="text-gray-400 hover:text-gold-400 transition-colors">About Us</a></li><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">Our Products</a></li><li><a href="partners.html" class="text-gray-400 hover:text-gold-400 transition-colors">Partners</a></li><li><a href="contact.html" class="text-gray-400 hover:text-gold-400 transition-colors">Contact</a></li></ul></div><div><h4 class="text-white font-semibold mb-4">Products</h4><ul class="space-y-2 text-sm"><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">FF&E &mdash; Furniture & Fixtures</a></li><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">OS&E &mdash; Operating Supplies</a></li><li><a href="divisions.html" class="text-gray-400 hover:text-gold-400 transition-colors">Wine & Spirits</a></li></ul></div><div><h4 class="text-white font-semibold mb-4" data-i18n="footer.contact">Contact</h4><ul class="space-y-2 text-sm text-gray-400"><li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-gold-500"></i><a href="mailto:info@solidmegasukses.com" class="hover:text-gold-400 transition-colors">info@solidmegasukses.com</a></li><li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-gold-500"></i><a href="tel:+6274712345" class="hover:text-gold-400 transition-colors">+62 747 123 45</a></li><li class="flex items-start gap-2"><i data-lucide="map-pin" class="w-4 h-4 text-gold-500 mt-0.5"></i><span>Bintan, Riau Islands, Indonesia</span></li></ul></div></div><div class="border-t border-white/10 mt-10 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-gray-500"><p>&copy; 2026 Solid Mega Sukses. All rights reserved.</p><p>Premium Hospitality B2B Supply Solutions</p></div></div></footer>
+<script src="translations.js?v=2"></script>
+<script src="script.js?v=2"></script>
+</body>
+</html>
+
+
